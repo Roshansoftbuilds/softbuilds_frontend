@@ -1,6 +1,6 @@
 import { getToken } from "./auth";
 
-export const API_BASE = "https://softbuilds-backend-cnyq7a4g4-roshansoftbuilds-projects.vercel.app/";
+export const API_BASE = "https://softbuilds-backend.vercel.app";
 
 async function request(path, { method = "GET", body, auth = true } = {}) {
   const headers = { "Content-Type": "application/json" };
